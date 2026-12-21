@@ -1,6 +1,6 @@
 <img src="banner.png" alt="Maximiliano Fischer, soluciones técnicas y digitales a medida" width="100%">
 
-Desarrollo aplicaciones web que resuelven problemas concretos. Llevo cada producto de punta a punta, desde definir qué tiene que hacer el sistema hasta la arquitectura, la configuración de entornos, las pruebas y el despliegue. Además hago soporte técnico y reparación de computadoras. Córdoba, Argentina.
+Desarrollo aplicaciones web que resuelven problemas concretos. Llevo cada producto de punta a punta, desde definir qué tiene que hacer el sistema hasta la arquitectura, la configuración de entornos, las pruebas y el despliegue. Además hago soporte técnico y reparación de computadoras.
 
 ## En producción
 
