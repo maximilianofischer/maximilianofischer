@@ -8,6 +8,11 @@ Desarrollo aplicaciones web que resuelven problemas concretos. Llevo cada produc
 - [Transportes Restovich](https://transportesrestovich.cl), sitio con cotizador de fletes y panel de administración para una empresa de carga en Chile.
 - [Cobramos](https://cobramos.app), seguimiento de cuotas en uso diario en un gimnasio de 150 socios.
 
+<p>
+  <a href="https://farmacita.ar"><img src="capturas/farmacita.png" alt="Farmacita, listado de farmacias de turno y abiertas en Cosquín" width="41.8%"></a>
+  <a href="https://transportesrestovich.cl"><img src="capturas/restovich.png" alt="Cotizador de envíos de Transportes Restovich" width="56.9%"></a>
+</p>
+
 El código de estos proyectos es privado.
 
 ## Herramientas
@@ -16,7 +21,7 @@ TypeScript, React, Next.js, Tailwind CSS, Supabase (PostgreSQL, auth, RLS), Pyth
 
 ## Contacto
 
-[LinkedIn](https://linkedin.com/in/maximilianofischer) · [WhatsApp +54 9 3541 62-2186](https://wa.me/5493541622186)
+[Portafolio en PDF](portafolio-maximiliano-fischer.pdf) · [LinkedIn](https://linkedin.com/in/maximilianofischer) · [WhatsApp +54 9 3541 62-2186](https://wa.me/5493541622186)
 
 ---
 
