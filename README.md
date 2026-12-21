@@ -4,14 +4,21 @@ Desarrollo aplicaciones web que resuelven problemas concretos. Llevo cada produc
 
 ## En producción
 
-- [Farmacita](https://farmacita.ar), farmacias de turno y abiertas con mapa, horarios y turnero mensual. Funciona desde 2025.
-- [Transportes Restovich](https://transportesrestovich.cl), sitio con cotizador de fletes y panel de administración para una empresa de carga en Chile.
-- [Cobramos](https://cobramos.app), seguimiento de cuotas en uso diario en un gimnasio de 150 socios.
+[Farmacita](https://farmacita.ar), farmacias de turno y abiertas con mapa, horarios y turnero mensual. Funciona desde 2025.
 
 <p>
-  <a href="https://farmacita.ar"><img src="capturas/farmacita.png" alt="Farmacita, listado de farmacias de turno y abiertas en Cosquín" width="41.8%"></a>
-  <a href="https://transportesrestovich.cl"><img src="capturas/restovich.png" alt="Cotizador de envíos de Transportes Restovich" width="56.9%"></a>
+  <a href="https://farmacita.ar"><img src="capturas/farmacita-listado.png" alt="Farmacita, farmacia de turno y abiertas en Cosquín" width="49.2%"></a>
+  <a href="https://farmacita.ar"><img src="capturas/farmacita-mapa.png" alt="Farmacita, mapa de farmacias de Cosquín" width="49.2%"></a>
 </p>
+
+[Transportes Restovich](https://transportesrestovich.cl), sitio con cotizador de fletes y panel de administración para una empresa de carga en Chile.
+
+<p>
+  <a href="https://transportesrestovich.cl"><img src="capturas/restovich-principal.png" alt="Transportes Restovich, página principal" width="58.2%"></a>
+  <a href="https://transportesrestovich.cl"><img src="capturas/restovich-cotizar.png" alt="Transportes Restovich, cotizador de envíos" width="40.3%"></a>
+</p>
+
+[Cobramos](https://cobramos.app), seguimiento de cuotas en uso diario en un gimnasio de 150 socios.
 
 El código de estos proyectos es privado.
 
